@@ -1,4 +1,4 @@
-The project is worked upon by 22 students in Group 2 for the SOFTENG 701, Advanced Software Engineering Development Methods. The following is a list of contributions made by each contributor:
+The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced Software Engineering Development Methods. The following is a list of contributions made by each contributor:
 
 - **Babra Ajaz**
 
