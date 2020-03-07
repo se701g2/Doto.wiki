@@ -36,7 +36,7 @@ The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced S
 
 - **Casey Wong** - [cwon880](https://github.com/cwon880)
 
-- **Jason Yao** - 
+- **Jason Yao** - [tigerj2](https://github.com/tigerj2)
 
 - **Wen Yu** - 
 
