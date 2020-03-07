@@ -7,7 +7,7 @@ The following is a list of milestones/features with their expected dates of comp
 * Assign all 22 group members to different parts of the tech stack
 * Set up Linting rules
 * Define code of conduct
-* Setup Slack for communication
+* Set up Slack for communication
 
 ## Milestone 2 - Create base prototype for application - **13/03/2020**
 * Able to add a task
