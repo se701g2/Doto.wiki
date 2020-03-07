@@ -6,5 +6,14 @@
  - Commmits have been squashed
  -  The pull request title is of the following format : {issue/bug...}/(Issue Number) - Name of issue. E.g bug/30-Fix-Project
  -  The description uses [github syntax](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) to link to the issue. E,g Resolves se701g2/Doto#4
+
+**Code Review Guidelines:**
+The general guidelines are as follows:
+-Check all unit tests are passed (unit-tests, integration tests etc.)
+-Check/Clean the commenting, spelling and TODO's
+-If you make a change need to explain what it was and why the change needs to be made
+-Also dont forget to review your own code!
+See [Code Review Checklist](https://www.michaelagreiler.com/code-review-checklist/) for more details
+
 - At least two reviewers assigned. One of which must be the assigner of the issue.
 - If there are merge conflicts, run git rebase as opposed to git merge with master.
