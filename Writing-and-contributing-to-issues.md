@@ -3,6 +3,7 @@ For each issue that you want to create, you should write a user story that match
 
 **_As a sandwich developer, I want to add tomatoes to my sandwich so that the sandwich becomes more delicious_**
 
-**_Acceptance Criteria_**
+**_Acceptance Criteria:_**
+
 **_the new sandwich now contains tomatoes_**
 
