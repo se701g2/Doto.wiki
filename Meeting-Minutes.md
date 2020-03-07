@@ -1,1 +1,1 @@
-link to meeting minutes in drive
+06/03 : [Meeting Minutes 06/03](https://docs.google.com/document/d/13ZEvKeEtNXwdq1do0Md1AKnEywazenzE3-xmC6m-Zow/edit?usp=sharing)
