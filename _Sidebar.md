@@ -1,5 +1,9 @@
 * [Home](https://github.com/se701g2/Doto/wiki/)
-* [Contributors and Contributions](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
-* [Tech-Stack](https://github.com/se701g2/Doto/wiki/Tech-Stack)
-* [License](https://github.com/se701g2/Doto/wiki/License)
-* [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
+* Team
+  * [Contributors and Contributions](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
+* Best practices
+  * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
+  * [Writing and contributing to issues](https://github.com/se701g2/Doto/wiki/Writing-and-contributing-to-issues)
+* Tech
+  * [Tech-Stack](https://github.com/se701g2/Doto/wiki/Tech-Stack)
+  * [License](https://github.com/se701g2/Doto/wiki/License)
