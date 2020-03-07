@@ -2,7 +2,7 @@ The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced S
 
 - **Babra Ajaz** - [baja156](https://github.com/baja156)
 
-- **Isabelle Beaumont** - 
+- **Isabelle Beaumont** - [isabellelucy](https://github.com/isabellelucy)
 
 - **Nisarag Bhatt** - [FocalChord](https://github.com/FocalChord)
 
