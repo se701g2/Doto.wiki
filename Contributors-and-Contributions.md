@@ -26,7 +26,7 @@ The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced S
 
 - **Feneel Sanghavi** - [fsan110](https://github.com/fsan110)
 
-- **Mario Sinovcic** - 
+- **Mario Sinovcic** - [MarioSinovcic](https://github.com/MarioSinovcic)
 
 - **Jonathan Venema** - [jonathanvenema98](https://github.com/jonathanvenema98)
 
