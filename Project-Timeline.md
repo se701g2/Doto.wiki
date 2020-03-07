@@ -15,5 +15,6 @@ The following is a list of milestones/features with their expected dates of comp
 * Basic front-end UI set up
 * Add labels and end-dates to tasks
 * Able to choose task priorities
+* Server set up so that application isn't local
 
 ## Milestone 3 - to be decided...
