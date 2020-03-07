@@ -20,7 +20,7 @@ The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced S
 
 - **Dalton Lim** - [daltonlim](https://github.com/daltonlim)
 
-- **Lakshya Oberoi** - 
+- **Lakshya Oberoi** - [lakshyaoberoi](https://github.com/lakshyaoberoi)
 
 - **In Ha Ryu** - [Cvos0162](https://github.com/Cvos0162)
 
