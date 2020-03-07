@@ -1,4 +1,5 @@
 * [Home](https://github.com/se701g2/Doto/wiki/)
+  * [Project Timeline](https://github.com/se701g2/Doto/wiki/Project-Timeline)
 * Team
   * [Contributors and Contributions](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
   * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
