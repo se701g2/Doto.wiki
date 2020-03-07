@@ -1,6 +1,7 @@
 * [Home](https://github.com/se701g2/Doto/wiki/)
 * Team
   * [Contributors and Contributions](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
+  * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
 * Best practices
   * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
   * [Writing and contributing to issues](https://github.com/se701g2/Doto/wiki/Writing-and-contributing-to-issues)
