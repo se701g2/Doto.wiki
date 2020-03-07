@@ -1,3 +1,4 @@
+### Overview of Git workflow
 The git workflow that we will be following can be found [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). The general steps of this flow is as follows:
 
 - Fork and clone the main repository
