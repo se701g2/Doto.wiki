@@ -1,7 +1,7 @@
 The git workflow that we will be following can be found [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). The general steps of this flow is as follows:
 
 - Fork and clone the main repository
-- Create a new feature branch every time you start work on a new issue. Feature branches should have descriptive names. You should branch from master.
+- Create a new feature branch every time you start work on a new issue. Feature branches should follow the convention of {issue-type}/{issue-number}-{issue-title} eg. If you have an issue which is a bug with number 30 and title Fix Headers your branch should be named bug/30-Fix-Headers. You should branch from master.
 - Make your changes in the feature branch in your local clone. If the change is large, consider using a feature flag and multiple pull requests.
 - Update your local repository with the most recent code from the main repository. Remember to rebase often - don't wait until all changes have been made. 
 - Test your changes - run all existing tests and any new tests you have created, run the code and make sure the application works as expected. 
