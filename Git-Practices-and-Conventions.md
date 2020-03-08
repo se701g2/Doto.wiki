@@ -1,4 +1,4 @@
-### Overview of Git workflow
+## Overview of Git workflow
 The git workflow that we will be following can be found [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). The general steps of this flow is as follows:
 
 - Fork and clone the main repository
@@ -12,7 +12,7 @@ The git workflow that we will be following can be found [here](https://www.atlas
 
 
 
-### Branch naming strategy
+## Branch naming strategy
 
 Feature branches should follow the convention of **{issue-type}/{issue-number}-{issue-title}** eg. If you have an issue which is a **bug** with **number 30** and title **Fix Headers** your branch should be named _**bug/30-Fix-Headers**_. You should branch from latest version of master before starting (Most of the time, unless branching off a feature to extend its functionality or fix a bug etc).
 
