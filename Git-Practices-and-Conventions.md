@@ -8,7 +8,7 @@ The git workflow that we will be following can be found [here](https://www.atlas
 - Test your changes - run all existing tests and any new tests you have created, run the code and make sure the application works as expected. 
 - Create a pull request. The pull request should follow the conventions set out [here](https://github.com/se701g2/Doto/wiki/Pull-request-guidelines). The body should provide more details about what changes have been made and should reference the number of the associated issues, eg "Fixed synchronization issue closes #123". The tile of the pull request should not just reference the issue number - it should succintly describe the actual changes. 
 - Another team member must review and approve of the pull request, we have set the minimum number of reviewers to 2 so make sure at least 2 members code review the pull request.
-- Once the reviewer approves the pull request, they can merge your contribution into the main repository. Do not merge your own pull requests. 
+- Once the reviewer approves the pull request, they can merge your contribution into the main repository. **Do not merge your own pull requests. **
 
 
 
