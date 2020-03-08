@@ -32,7 +32,7 @@ The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced S
 
 - **Yin Wang** - [allenwang968](https://github.com/allenwang968)
 
-- **Dinith Wannigama** - 
+- **Dinith Wannigama** - [dinith1](https://github.com/dinith1)
 
 - **Casey Wong** - [cwon880](https://github.com/cwon880)
 
