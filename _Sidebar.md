@@ -2,7 +2,7 @@
   * [Project Timeline](https://github.com/se701g2/Doto/wiki/Project-Timeline)
   * [Code of Conduct](https://github.com/se701g2/Doto/wiki/Code-of-Conduct)
 * Team
-  * [Contributors and Contributions](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
+  * [Contributors](https://github.com/se701g2/Doto/wiki/Contributors-and-Contributions)
   * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
 * Best practices
   * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
