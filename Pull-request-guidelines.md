@@ -18,4 +18,4 @@ See [Code Review Checklist](https://www.michaelagreiler.com/code-review-checklis
 - At least two reviewers assigned. One of which must be the assigner of the issue.
 - If there are merge conflicts, run git rebase as opposed to git merge with master.
 
-**Do not merge your own pull request, one of the reviewers should do that **
+**Do not merge your own pull request, one of the reviewers should do that**
