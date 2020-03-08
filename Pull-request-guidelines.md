@@ -1,3 +1,7 @@
+**Important: Do not merge your own pull request, one of the reviewers should will merge it**
+
+
+
  The pull request is complete according to the following criteria:
   -  Acceptance criteria have been met
   -  The documentation is kept up-to-date
@@ -18,4 +22,3 @@ See [Code Review Checklist](https://www.michaelagreiler.com/code-review-checklis
 - At least two reviewers assigned. One of which must be the assigner of the issue.
 - If there are merge conflicts, run git rebase as opposed to git merge with master.
 
-**Do not merge your own pull request, one of the reviewers should do that**
