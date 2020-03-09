@@ -6,6 +6,7 @@
   * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
 * Best practices
   * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
+  * [Feature Flagging](https://github.com/se701g2/Doto/wiki/Feature-Flagging)
   * [Writing and contributing to issues](https://github.com/se701g2/Doto/wiki/Writing-and-contributing-to-issues)
   * [Pull request guidelines](https://github.com/se701g2/Doto/wiki/Pull-request-guidelines)
   * [Commenting guidelines](https://github.com/se701g2/Doto/wiki/Commenting-guidelines)
