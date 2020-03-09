@@ -3,4 +3,4 @@ The feature flagging service we will be using is ConfigCat. Information for sett
 - The feature flag is enabled in test environments and checked to see if it causes any issues.
 - Upon successful tests and no regressions, you may proceed to enable it in production.
 - Once the feature flag has been in production for a while, with no regressions, the feature flag can be deprecated.
-- All mentions of the feature flag key are to be removed from the code and the feature flag deleted.
+- All mentions of the feature flag key are to be removed from the code and the feature flag deleted from ConfigCat.
