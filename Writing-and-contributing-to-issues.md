@@ -24,5 +24,6 @@ We will be using labels to tag and categorise issues so it is clear which team s
 - Bug: This tag is if the issue is reporting a bug. The issue description for a bug is slightly different to the normal user story and is outlined above.
 - Frontend: this tag specifies that the issue is related to the frontend team
 - Backend: this tag specifies that the issue is related to the backend team
+- DevOps: this tag specifies that the issue is related to the DevOps team
 
 
