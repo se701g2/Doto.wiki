@@ -25,5 +25,5 @@ We will be using labels to tag and categorise issues so it is clear which team s
 - Frontend: this tag specifies that the issue is related to the frontend team
 - Backend: this tag specifies that the issue is related to the backend team
 - DevOps: this tag specifies that the issue is related to the DevOps team
-
+- Tech Debt: this tag relates to any issues that are a result of legacy decisions 
 
