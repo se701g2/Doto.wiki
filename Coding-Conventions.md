@@ -10,6 +10,9 @@
 - JSON key names
   - `lower_snake_case` for constant values (e.g. data returned by API)
   - `lowerCamelCase` if using them in a similar way to `const` and `let`
+- **DON'T USE `var`**
+- Always use `const` if the value won't change
+- Otherwise use `let`
 
 ---
 
@@ -30,14 +33,21 @@
 ---
 
 # Brackets
-- Put opening curly brackets on the same line for `if`, `for` and `while`
-  - e.g. `if (...) {`
-  - NOT ```if (...)
-           </br>{```
-- Entry point of program at top
-- Called methods below caller method
-- Catching errors (err)
-- Always use curly braces, even if one statement follows the if/for/arrow function
-- DON'T USE `var`
-- Always use `const` if the value won't change
-- Otherwise use `let`
+- Put opening curly brackets on the same line of `if`, `for` and `while`, not on a new line
+- Always use curly braces, even if one statement follows the `if`, `for`, `while`, etc.
+- Be smart when using brackets for compound `if` conditions -> Make it READABLE
+
+---
+
+# Errors
+- Use `err` for naming the error when catching it
+- Throw meaningful error messages
+
+---
+# Code Layout
+- Put imports at the top
+- Put constants/variable declarations below imports
+- Put the entry point of the program at the bottom (e.g. `main()`)
+- Put the first method called by `main()` at the top below the constants
+- Put called methods below the caller
+
