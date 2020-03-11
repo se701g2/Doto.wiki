@@ -5,7 +5,7 @@
   * [Contributors](https://github.com/se701g2/Doto/wiki/Contributors)
   * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
 * Best practices
-  * [Coding Conventions]()
+  * [Coding Conventions](https://github.com/se701g2/Doto/wiki/Coding-Conventions)
   * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
   * [Feature Flagging](https://github.com/se701g2/Doto/wiki/Feature-Flagging)
   * [Writing and contributing to issues](https://github.com/se701g2/Doto/wiki/Writing-and-contributing-to-issues)
