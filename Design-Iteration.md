@@ -1,4 +1,4 @@
 Welcome to the Design iterations page. In this page, you will see all of the design iterations we have gone through to make the web app. 
 
 Low-Fi Diagrams
-![](https://imgur.com/a/gZYnEkA)
+![](https://imgur.com/ktJWVYh)
