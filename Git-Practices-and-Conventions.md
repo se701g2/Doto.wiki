@@ -22,3 +22,12 @@ Feature branches should follow the convention of **{issue-type}/{issue-number}-{
 2) On terminal clone the fork to your computer via `git clone <your repo>`
 3) Set up upstream by `git remote add upstream https://github.com/se701g2/Doto.git`
 4) To make sure you don't accidentally push to your upstream, use this command: `git remote set-url --push upstream no_push`
+
+## Syncing with upstream and rebasing.
+1) Sync with the upstream using the following commands:
+`git fetch upstream
+git checkout master
+git merge upstream/master`
+2) Once you have synced your master with upstream, run the following commands to rebase as opposed to merging.
+`git checkout <feature-branch>
+git rebase master`
