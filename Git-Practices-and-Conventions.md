@@ -25,9 +25,13 @@ Feature branches should follow the convention of **{issue-type}/{issue-number}-{
 
 ## Syncing with upstream and rebasing.
 1) Sync with the upstream using the following commands:
-`git fetch upstream
+```
+git fetch upstream
 git checkout master
-git merge upstream/master`
+git merge upstream/master
+```
 2) Once you have synced your master with upstream, run the following commands to rebase as opposed to merging.
-`git checkout <feature-branch>
-git rebase master`
+```
+git checkout <feature-branch>
+git rebase master
+```
