@@ -51,3 +51,7 @@
 - Put the first method called by `main()` at the top below the constants
 - Put called methods below the caller
 
+---
+
+# Comments
+- Don't commit commented out code to master, unless it's for a very good reason
