@@ -12,3 +12,4 @@ Generally, we want to follow these basic guidelines when commenting code:
 * Avoid comment structure that would go against our linting rules
 * Check that the comment makes sense with respect to the code
    * Don't imply that the code does something other than what it actually does
+* Don't commit commented out code to master, unless it's for a very good reason
