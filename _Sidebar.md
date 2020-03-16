@@ -15,6 +15,7 @@
 * Tech
   * [Tech-Stack](https://github.com/se701g2/Doto/wiki/Tech-Stack)
   * [License](https://github.com/se701g2/Doto/wiki/License)
+  * [Future Works](https://github.com/se701g2/Doto/wiki/Future-Works)
 * Front End
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
 * Back End
