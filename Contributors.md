@@ -1,4 +1,4 @@
-The project is worked upon by 22 students in Group 2 for SOFTENG 701, Advanced Software Engineering Development Methods. The following is a list of contributors including their GitHub usernames:
+The project is worked upon by 21 students in Group 2 for SOFTENG 701, Advanced Software Engineering Development Methods. The following is a list of contributors including their GitHub usernames:
 
 |Contributor|Github Username|
 |-----------|---------------|
