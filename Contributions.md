@@ -1,1 +1,33 @@
-hello
+# Front End 
+
+| Team Member | Contribution|
+|-------------|-------------|
+|**Babra Ajaz**|(pls add ur contributions)|
+|**Isabelle Beaumont**|(pls add ur contributions)|
+|**Nisarag Bhatt**|(pls add ur contributions)|
+|**Jaime-Lee Bird**|(pls add ur contributions)|
+|**Rishab Goswami**|(pls add ur contributions)|
+|**Lakshay Oberoi**|(pls add ur contributions)|
+|**In Ha Ryu**|(pls add ur contributions)|
+|**Mario Sinovcic**|(pls add ur contributions)|
+|**Dinith Wannigama**|(pls add ur contributions)|
+
+# Back End
+| Team Member | Contribution|
+|-------------|-------------|
+|**Lucy Chen**|(pls add ur contributions)|
+|**Ian Chua**|(pls add ur contributions)|
+|**Shane Du Plessis**|(pls add ur contributions)|
+|**Feneel Sanghavi**|(pls add ur contributions)|
+|**Jonathan Venema**|(pls add ur contributions)|
+|**Yin Wang**|(pls add ur contributions)|
+|**Jason Yao**|(pls add ur contributions)|
+|**Tao Natalie Zhu**|(pls add ur contributions)|
+|**Yiran Zou**|(pls add ur contributions)|
+
+# Dev-ops
+| Team Member | Contribution|
+|-------------|-------------|
+|**Reshad Contractor**|(pls add ur contributions)|
+|**Casey Wong**|(pls add ur contributions)|
+|**Dalton Lim**|(pls add ur contributions)|
