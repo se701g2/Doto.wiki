@@ -3,6 +3,7 @@
   * [Code of Conduct](https://github.com/se701g2/Doto/wiki/Code-of-Conduct)
 * Team
   * [Contributors](https://github.com/se701g2/Doto/wiki/Contributors)
+  * [Contributions](https://github.com/se701g2/Doto/wiki/Contributions)
   * [Meeting minutes](https://github.com/se701g2/Doto/wiki/Meeting-Minutes)
 * Best practices
   * [Coding Conventions](https://github.com/se701g2/Doto/wiki/Coding-Conventions)
