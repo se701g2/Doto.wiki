@@ -9,7 +9,7 @@
 |**Rishab Goswami**|(pls add ur contributions)|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|(pls add ur contributions)|
-|**Mario Sinovcic**|(pls add ur contributions)|
+|**Mario Sinovcic**|Front-end development, API integration|
 |**Dinith Wannigama**|(pls add ur contributions)|
 
 # Back End
