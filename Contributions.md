@@ -6,7 +6,7 @@
 |**Isabelle Beaumont**|(pls add ur contributions)|
 |**Nisarag Bhatt**|(pls add ur contributions)|
 |**Jaime-Lee Bird**|(pls add ur contributions)|
-|**Rishab Goswami**|(pls add ur contributions)|
+|**Rishab Goswami**|Frontend UI design, Documentation|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|(pls add ur contributions)|
 |**Mario Sinovcic**|Front-end development, API integration|
