@@ -8,7 +8,7 @@
 |**Jaime-Lee Bird**|(pls add ur contributions)|
 |**Rishab Goswami**|Frontend UI design, Documentation|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
-|**In Ha Ryu**|(pls add ur contributions)|
+|**In Ha Ryu**|Front-end Routing, Frontend Unit Test|
 |**Mario Sinovcic**|Front-end development, API integration|
 |**Dinith Wannigama**|(pls add ur contributions)|
 
