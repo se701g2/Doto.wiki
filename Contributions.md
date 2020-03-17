@@ -7,7 +7,7 @@
 |**Nisarag Bhatt**|(pls add ur contributions)|
 |**Jaime-Lee Bird**|(pls add ur contributions)|
 |**Rishab Goswami**|(pls add ur contributions)|
-|**Lakshay Oberoi**|(pls add ur contributions)|
+|**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|(pls add ur contributions)|
 |**Mario Sinovcic**|(pls add ur contributions)|
 |**Dinith Wannigama**|(pls add ur contributions)|
