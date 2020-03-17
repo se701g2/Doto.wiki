@@ -4,7 +4,7 @@
 |-------------|-------------|
 |**Babra Ajaz**|(pls add ur contributions)|
 |**Isabelle Beaumont**|(pls add ur contributions)|
-|**Nisarag Bhatt**|(pls add ur contributions)|
+|**Nisarag Bhatt**|(Setting up react frontend configured with Eslint, Prettier and Material UI. Made Login Page and Global Theme changer with unit tests.)|
 |**Jaime-Lee Bird**|(pls add ur contributions)|
 |**Rishab Goswami**|Frontend UI design, Documentation|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
