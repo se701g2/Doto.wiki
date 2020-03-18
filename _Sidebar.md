@@ -23,6 +23,7 @@
   * Front end meeting minutes
   * Back end meeting minutes
     * [Meeting 1](https://github.com/se701g2/Doto/wiki/Back-end-meeting-1)
+    * [Meeting 2](https://github.com/se701g2/Doto/wiki/Back-end-meeting-2)
   * General meeting minutes
 * Devops
   * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
