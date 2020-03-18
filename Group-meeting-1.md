@@ -24,7 +24,7 @@ Nisarag, Ian, Dalton, Jamie
   * Automatic scheduling
   * Points for accomplishments
   * Manually assigning tasks   
-*Stack
+* Stack
   * React (TS), C#, AWS ? ? 
 
 ## Conclusions/ Summary:
