@@ -25,5 +25,9 @@
     * [Meeting 1](https://github.com/se701g2/Doto/wiki/Back-end-meeting-1)
     * [Meeting 2](https://github.com/se701g2/Doto/wiki/Back-end-meeting-2)
   * General meeting minutes
+    * [Meeting 1](https://github.com/se701g2/Doto/wiki/Group-meeting-1)
+    * [Meeting 2](https://github.com/se701g2/Doto/wiki/Group-meeting-2)
+    * [Meeting 3](https://github.com/se701g2/Doto/wiki/Group-meeting-3)
+    * [Meeting 4](https://github.com/se701g2/Doto/wiki/Group-meeting-4)
 * Devops
   * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
