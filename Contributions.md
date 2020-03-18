@@ -28,6 +28,6 @@
 # Dev-ops
 | Team Member | Contribution|
 |-------------|-------------|
-|**Reshad Contractor**|CI/CD Pipelines, Setup deploys to Azure, Wiki Documentation|
+|**Reshad Contractor**|CI/CD Pipelines, Setup deploys to Azure, Documentation, Pull request Reviews|
 |**Casey Wong**|(pls add ur contributions)|
 |**Dalton Lim**|CI/CD Pipelines, Documentation, Pull request Reviews|
