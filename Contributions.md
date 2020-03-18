@@ -30,4 +30,4 @@
 |-------------|-------------|
 |**Reshad Contractor**|CI/CD Pipelines, Setup deploys to Azure, Wiki Documentation|
 |**Casey Wong**|(pls add ur contributions)|
-|**Dalton Lim**|(pls add ur contributions)|
+|**Dalton Lim**|CI/CD Pipelines, Documentation, Pull request Reviews|
