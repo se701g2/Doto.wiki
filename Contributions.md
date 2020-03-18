@@ -21,7 +21,7 @@
 |**Feneel Sanghavi**|(pls add ur contributions)|
 |**Jonathan Venema**|(pls add ur contributions)|
 |**Yin Wang**|(pls add ur contributions)|
-|**Jason Yao**|(pls add ur contributions)|
+|**Jason Yao**|Code reviews, API design, API implementation, Documentation|
 |**Tao Natalie Zhu**|(pls add ur contributions)|
 |**Yiran Zou**|(pls add ur contributions)|
 
