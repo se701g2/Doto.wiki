@@ -5,7 +5,7 @@
 |**Babra Ajaz**|(pls add ur contributions)|
 |**Isabelle Beaumont**|(pls add ur contributions)|
 |**Nisarag Bhatt**|(Setting up react frontend configured with Eslint, Prettier and Material UI. Made Login Page and Global Theme changer with unit tests.)|
-|**Jaime-Lee Bird**|(pls add ur contributions)|
+|**Jamie-Lee Bird**|Calendar Component UI|
 |**Rishab Goswami**|Frontend UI design, Documentation|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|Front-end Routing, Frontend Unit Test|
@@ -16,7 +16,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 |**Lucy Chen**|(pls add ur contributions)|
-|**Ian Chua**|(pls add ur contributions)|
+|**Ian Chua**|Documentation|
 |**Shane Du Plessis**|(pls add ur contributions)|
 |**Feneel Sanghavi**|(pls add ur contributions)|
 |**Jonathan Venema**|(pls add ur contributions)|
