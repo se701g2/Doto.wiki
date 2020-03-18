@@ -3,7 +3,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 |**Babra Ajaz**|(pls add ur contributions)|
-|**Isabelle Beaumont**|(pls add ur contributions)|
+|**Isabelle Beaumont**|Front end UI designs, Header UI|
 |**Nisarag Bhatt**|(Setting up react frontend configured with Eslint, Prettier and Material UI. Made Login Page and Global Theme changer with unit tests.)|
 |**Jamie-Lee Bird**|Calendar Component UI|
 |**Rishab Goswami**|Frontend UI design, Documentation|
