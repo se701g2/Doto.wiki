@@ -19,5 +19,9 @@
 * Front End
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
 * Back End
+* Meeting Minutes
+  * Front end meeting minutes
+  * Back end meeting minutes
+  * General meeting minutes
 * Devops
   * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
