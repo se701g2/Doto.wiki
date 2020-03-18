@@ -20,4 +20,4 @@
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
 * Back End
 * Devops
-  * [CI/CD](https://github.com/se701g2/Doto/wiki/Devops-and-CI-CD)
+  * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
