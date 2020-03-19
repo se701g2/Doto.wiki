@@ -1,6 +1,7 @@
 * [Home](https://github.com/se701g2/Doto/wiki/)
   * [Project Timeline](https://github.com/se701g2/Doto/wiki/Project-Timeline)
   * [Code of Conduct](https://github.com/se701g2/Doto/wiki/Code-of-Conduct)
+  * [Future Works](https://github.com/se701g2/Doto/wiki/Future-Works)
 * Team
   * [Contributors](https://github.com/se701g2/Doto/wiki/Contributors)
   * [Contributions](https://github.com/se701g2/Doto/wiki/Contributions)
