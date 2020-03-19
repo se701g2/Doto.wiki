@@ -18,6 +18,9 @@
 * Front End
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
 * Back End
+* Devops
+  * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
+  * [Connecting to Database](https://github.com/se701g2/Doto/wiki/Connecting-to-production-and-test-database)
 * Meeting Minutes
   * Front end meeting minutes
   * Back end meeting minutes
@@ -28,5 +31,3 @@
     * [Meeting 2](https://github.com/se701g2/Doto/wiki/Group-meeting-2)
     * [Meeting 3](https://github.com/se701g2/Doto/wiki/Group-meeting-3)
     * [Meeting 4](https://github.com/se701g2/Doto/wiki/Group-meeting-4)
-* Devops
-  * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-Continuous-Deployment)
