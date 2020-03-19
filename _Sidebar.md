@@ -18,6 +18,7 @@
   * [Future Works](https://github.com/se701g2/Doto/wiki/Future-Works)
 * Front End
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
+  * [Usage Examples](https://github.com/se701g2/Doto/wiki/Usage-Example)
 * Back End
   * [API Documentation](https://github.com/se701g2/Doto/wiki/API-Documentation)
   * [Database Schema](https://github.com/se701g2/Doto/wiki/Database-Schema)
