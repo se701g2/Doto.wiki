@@ -175,7 +175,8 @@ Used to schedule a task
 **Data constraints**:
 ```json
 {
-	"Title" : "Name for schedule task",
+        "Task_id": [unique task id string],	
+        "Title" : "Name for schedule task",
 	"Description"  : "[Description for task]",
 	"Start_Date" : "[Time of creation]",
 	"End_Date" : "[Time to finish task by]",
@@ -189,7 +190,8 @@ Used to schedule a task
 With all fields filled
 ```json
 {
-	"Title" : "Eat dinner",
+        "Task_id": 1234,	
+        "Title" : "Eat dinner",
 	"Description"  : "Eat dinner for tonight",
 	"Start_Date" : "2020-03-12T09:50:00.000",
 	"End_Date" : "2020-03-19T10:55:00.000",
@@ -201,7 +203,8 @@ With all fields filled
 With only mandatory fields filled
 ```json
 {
-	"Title" : "Eat dinner",
+	"Task_id": 1234,
+        "Title" : "Eat dinner",
 	"Description"  : "Eat dinner for tonight",
 	"Start_Date" : "2020-03-12T09:50:00.000",
 	"End_Date" : "2020-03-19T10:55:00.000",
@@ -247,7 +250,7 @@ Used to update a user’s task
 **Data Constraints**:
 ```json
 {
-    	"id" : "1234",
+    	"task_id" : "1234",
 	"Title" : "[Name for schedule task]",
 	"Description"  : "[Description for task]",
 	"Start_Date" : "[Time of creation]",
@@ -259,7 +262,7 @@ Used to update a user’s task
 **Data example**:
 ```json
 {
-    	"id" : "1234",
+    	"task_id" : "1234",
 	"Title" : "Eat breakfast",
 	"Description" : "Eat breakfast for today",
 	"Start_Date" : "2020-03-12T08:50:00.000",
@@ -303,7 +306,7 @@ Returns all the tasks the current user has
 ```json
 {
 
-	"id" : "1234",
+	"task_id" : "1234",
         "Title" : "Eat dinner",
         "Description"  : "Eat dinner for tonight",
         "Start_Date" : "2020-03-12T21:50:00.000",
@@ -313,7 +316,7 @@ Returns all the tasks the current user has
         "Color" : "Red"
 },
 {
-        "id" : "1231241244",
+        "task_id" : "1231241244",
         "Title" : "Eat lunch",
         "Description"  : "Eat lunch for today",
         "Start_Date" : "2020-03-12T13:50:00.000",
