@@ -1,5 +1,3 @@
-## Front End Meeting 1
-
 **Date:** 
 11/03/2020
 
