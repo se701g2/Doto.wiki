@@ -11,6 +11,7 @@
   * [Writing and contributing to issues](https://github.com/se701g2/Doto/wiki/Writing-and-contributing-to-issues)
   * [Pull request guidelines](https://github.com/se701g2/Doto/wiki/Pull-request-guidelines)
   * [Commenting guidelines](https://github.com/se701g2/Doto/wiki/Commenting-guidelines)
+---
 * Tech
   * [Tech-Stack](https://github.com/se701g2/Doto/wiki/Tech-Stack)
   * [License](https://github.com/se701g2/Doto/wiki/License)
