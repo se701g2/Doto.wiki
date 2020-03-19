@@ -371,7 +371,7 @@ If the user enters an invalid task ID
     "Deleted" : "False"
 }
 ```
-# Authenticate with Google
+# Get Google Authentication
 
 Takes user to google sign in page. Upon sign in redirects user to main
 calendar page.
