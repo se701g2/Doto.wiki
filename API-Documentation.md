@@ -1,4 +1,4 @@
-# Register
+# Add new User
 
 Used to register the user for the application
 
@@ -114,9 +114,9 @@ Get the user information such as email, id, profile pic string etc
 Returns the information of the user
 ```json
 {
-	"id" : "1234",
+	"_id" : "1234",
 	"email": "test@gmail.com", 
-	"name": "Lucy"
+	"name": "Lucy", 
 }
 ```
 
@@ -189,7 +189,6 @@ Used to schedule a task
 With all fields filled
 ```json
 {
-	"id" : "1234",
 	"Title" : "Eat dinner",
 	"Description"  : "Eat dinner for tonight",
 	"Start_Date" : "2020-03-12T09:50:00.000",
@@ -202,7 +201,6 @@ With all fields filled
 With only mandatory fields filled
 ```json
 {
-	"id" : "1234",
 	"Title" : "Eat dinner",
 	"Description"  : "Eat dinner for tonight",
 	"Start_Date" : "2020-03-12T09:50:00.000",
@@ -222,14 +220,14 @@ With only mandatory fields filled
 For a successful task scheduled
 ```json
 {
-    "task_id" : "1234",
+    "_id" : "1234",
     "Successful" : "True"
 }
 ```
 For an unsuccessful task scheduled
 ```json
 {
-    "task_id" : "1234",
+    "_id" : "1234",
     "Successful" : "False"
 }
 ```
@@ -368,5 +366,29 @@ If the user enters an invalid task ID
 {
     "task_id" : "1234",
     "Deleted" : "False"
+}
+```
+# Get Google Authentication
+
+Get authentication token for user
+
+**URL** : `/api/auth/google`
+
+**URL parameters** : `email = the email of the user`
+
+**Method** : `GET`
+
+**Auth required** : `YES`
+
+## Success response
+
+**Code** : `200 OK`
+
+**Content examples**
+
+Returns all the tasks the current user has
+```json
+{
+	"response" : "OK"
 }
 ```
