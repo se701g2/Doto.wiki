@@ -20,6 +20,7 @@
   * [Design Iterations](https://github.com/se701g2/Doto/wiki/Design-Iteration)
 * Back End
   * [API Documentation](https://github.com/se701g2/Doto/wiki/API-Documentation)
+  * [Database Schema](https://github.com/se701g2/Doto/wiki/Database-Schema)
 * Devops
   * [CI/CD](https://github.com/se701g2/Doto/wiki/Continuous-Integration-&-Continuous-Deployment)
   * [Connecting to Database](https://github.com/se701g2/Doto/wiki/Connecting-to-production-and-test-database)
