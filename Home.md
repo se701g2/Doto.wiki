@@ -1,6 +1,6 @@
 Welcome to the Doto wiki!
 
-Here you can find all of the information regarding our OSS project.
+All information regarding the OSS project DOTO can be found here.
 
 
 ![Doto Image](https://i.imgur.com/u0FLTWK.png)
