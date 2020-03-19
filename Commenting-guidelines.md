@@ -5,7 +5,7 @@ Generally, we want to follow these basic guidelines when commenting code:
   * All comment should be in line with each other unless they're in line comments for specific lines of code
 * Avoid obvious comments
   * If the comment is coded in a self explanatory manor, there is probably no need to write a comment for it
-* Have a consistent naming scheme when choosing variable names (can use Camel Case consistent with the Java Naming Convention see [Naming Conventions](https://en.wikipedia.org/wiki/Naming_convention_(programming)))
+* Have a consistent naming scheme when choosing variable names (use Camel Case consistent with the Java Naming Convention see [Naming Conventions](https://en.wikipedia.org/wiki/Naming_convention_(programming)))
 * Keep sentences within a certain area
   * If you have to scroll to the right of the screen to view a comment, it's probably better to start a new line
 * Keep the comments concise and to the point
