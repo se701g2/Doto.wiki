@@ -1,6 +1,6 @@
 ## Overview
 
-Developers only need to make sure they have a `.env` file containing the connection string to the development database. No additionaly work needed to connect to production database as everything has been set up to connect on deploy. 
+Developers only need to make sure they have a `.env` file containing the connection string to the development database. No additional work needed to connect to production database as everything has been set up to connect on deploy. 
 
 
 ## Development database
