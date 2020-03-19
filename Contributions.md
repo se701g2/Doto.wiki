@@ -22,7 +22,7 @@
 |**Jonathan Venema**|(pls add ur contributions)|
 |**Yin Wang**|(pls add ur contributions)|
 |**Jason Yao**|Code reviews, API design, API implementation, Documentation|
-|**Tao Natalie Zhu**|(pls add ur contributions)|
+|**Tao Natalie Zhu**|Pull request reviews, testing of API|
 |**Yiran Zou**|(pls add ur contributions)|
 
 # Dev-ops
