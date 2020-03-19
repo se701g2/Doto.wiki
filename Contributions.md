@@ -29,5 +29,5 @@
 | Team Member | Contribution|
 |-------------|-------------|
 |**Reshad Contractor**|CI/CD Pipelines, Setup deploys to Azure, Documentation, Pull request Reviews|
-|**Casey Wong**|(pls add ur contributions)|
+|**Casey Wong**|CI/CD Pipelines, Setup deploys to Azure, Documentation, Pull request Reviews|
 |**Dalton Lim**|CI/CD Pipelines, Documentation, Pull request Reviews|
