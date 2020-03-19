@@ -373,7 +373,7 @@ If the user enters an invalid task ID
 ```
 # Authenticate with Google
 
-Takes user to google sign up page. Upon sign in redirects user to main
+Takes user to google sign in page. Upon sign in redirects user to main
 calendar page.
 
 **URL** : `/api/auth/google`
