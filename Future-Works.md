@@ -5,3 +5,4 @@
 * Link email field to add an additional calendar.
 
 # Back-End Features
+* Refresh jwt tokens for users
