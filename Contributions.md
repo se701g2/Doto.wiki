@@ -15,7 +15,7 @@
 # Back End
 | Team Member | Contribution|
 |-------------|-------------|
-|**Lucy Chen**|(pls add ur contributions)|
+|**Lucy Chen**|Set up database, initial schema with unit tests and routing, Documentation, Pull request Reviews|
 |**Ian Chua**|Documentation|
 |**Shane Du Plessis**|(pls add ur contributions)|
 |**Feneel Sanghavi**|(pls add ur contributions)|
