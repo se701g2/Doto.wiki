@@ -1,1 +1,1 @@
-![Architecture Diagram](https://imgur.com/a/k8gqZUq)
+![Architecture Diagram](https://i.imgur.com/hLFNnL1.png)
