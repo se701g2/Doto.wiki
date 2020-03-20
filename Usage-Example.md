@@ -33,6 +33,7 @@ Clicking on the calendar button below the task adder on the left side of the pag
 By clicking on the task in the calendar you can expand and see more details about it.
 
 # Settings Page
-![Settings](https://imgur.com/7hqXJri.png)
-Clicking on the Settings button on the top right of the page will bring the user to the settings page. Here the user has the ability to change their name, email, the theme of the app,  working hours (decides the earliest and latest a task can be scheduled by the scheduler) and profile picture. 
+![Settings-Purple](https://i.imgur.com/zam05IU.png)
+![Settings-Green] (https://i.imgur.com/fs1uBis.png)
+Clicking on the Settings button on the top right of the page will bring the user to the settings page. Here the user can view their account info, input working ours and change calendar themes (these also persist on the Calendar page). 
 
