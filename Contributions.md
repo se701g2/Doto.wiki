@@ -22,7 +22,7 @@
 |**Jonathan Venema**|Backend API development and testing, swagger|
 |**Yin Wang**|(pls add ur contributions)|
 |**Jason Yao**|Code reviews, API design, API implementation, Documentation|
-|**Tao Natalie Zhu**|Pull request reviews, testing of API|
+|**Tao Natalie Zhu**|Pull request reviews, testing of API, Documentation|
 |**Yiran Zou**|Database schema, Google authentication|
 
 # Dev-ops
