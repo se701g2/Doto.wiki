@@ -1,10 +1,10 @@
-# Add new user
+# Get a user
 
-Used to register the user for the application
+Get a users information based off email
 
-**URL** : `/api/users/add`
+**URL** : `/user/get`
 
-**Method** : POST
+**Method** : GET
 
 ** Auth required** : NO
 
@@ -13,14 +13,12 @@ Used to register the user for the application
 ```json
 {
 	"Username" : "[Unique email address]",
-	"Password" : "[Password the user chooses]"
 }
 ```
 **Data example**:
 ```json
 {
 	"Username" : "jyao413@aucklanduni.ac.nz",
-	"Password"  : "softwareengineering"	
 }
 ```
 ## Success response
@@ -29,18 +27,15 @@ Used to register the user for the application
 
 **Content examples**
 
-For user that wants to register their account without doing it before
 ```json
 {
-    "_id": "1234",
-    "Successful": "True"
-}
-```
-For user that wants to register their account again
-```json
-{
-    "_id": " ",
-    "Successful": "False"
+
+	"name" : "Someone",
+        "email" : "jyao413@aucklanduni.ac.nz",
+        "password"  : "sfasfasf",
+        "_id" : "325235",
+        "_v" : ""
+
 }
 ```
 
@@ -48,15 +43,54 @@ For user that wants to register their account again
 
 User should not be able to register twice, and the username (email) of the account must be unique
 
+# Update a user
+
+Update a users information
+
+**URL** : `/user/update`
+
+**Method** : PUT
+
+** Auth required** : `YES`
+
+**Data constraints**
+
+```json
+{
+	"Username" : "[Unique email address]",
+}
+```
+**Data example**:
+```json
+{
+	"name" : "Someone",
+        "email" : "sshe335@aucklanduni.ac.nz",
+        "password"  : "sfasfasf",
+        "_id" : "",
+        "_v" : ""
+}
+```
+## Success response
+
+**Code** : `200 OK`
+
+**Content examples**
+
+```json
+{
+	"Success" : "OK",
+}
+```
+
 # Get all users
 
-Get users registerd
+Get users registered
 
-**URL** : `/api/users`
+**URL** : `/user/email`
 
 **Method** : `GET`
 
-**Auth required** : `YES`
+**Auth required** : `NO`
 
 ## Success response
 
