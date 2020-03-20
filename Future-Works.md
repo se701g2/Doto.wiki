@@ -12,6 +12,10 @@
 * Integrate name to show the calendar's name on the calendar page.
 * Link email field to add an additional calendar.
 
+### Tests:
+* Test if Add Task Modal correctly opens from Calendar Page
+* Test if theme change is applied from Settings Page
+
 # Back-End Features
 * Use tokens generated via google oauth instead of creating our own (we made our own for the lols)
 * Endpoints for frontend tasks (deleting tasks, etc.)
