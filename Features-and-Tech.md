@@ -19,3 +19,15 @@
 - Frontend and backend are built and deployed to separate URLs
 - The production database is hosted on Azure Cosmos DB
   - This is separate from the development database, which is hosted on MongoDB Atlas
+
+# Features
+## Backend
+- REST API used by the frontend
+- Database
+
+## Frontend
+- Login Page
+- Settings Page
+- Calendar Page
+  - Day/Week/Month/List Views
+  - Automatic Task Scheduling
