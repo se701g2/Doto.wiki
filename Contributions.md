@@ -10,7 +10,7 @@
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|Front-end Routing, Frontend Unit Test|
 |**Mario Sinovcic**|Front-end development, API integration|
-|**Dinith Wannigama**|(pls add ur contributions)|
+|**Dinith Wannigama**|Frontend task scheduling algorithm and integrated with/fixed create-task modal functionality, Documentation, Pull request Reviews|
 
 # Back End
 | Team Member | Contribution|
