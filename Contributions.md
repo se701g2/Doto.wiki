@@ -17,7 +17,7 @@
 |-------------|-------------|
 |**Lucy Chen**|Set up database, initial schema with unit tests and routing, Documentation, Pull request Reviews|
 |**Ian Chua**|Documentation|
-|**Shane Du Plessis**|(pls add ur contributions)|
+|**Shane Du Plessis**|Backend API routing|
 |**Feneel Sanghavi**|Backend Swagger, Documentation|
 |**Jonathan Venema**|Backend API development and testing, swagger|
 |**Yin Wang**|(pls add ur contributions)|
