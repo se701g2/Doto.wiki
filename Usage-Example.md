@@ -14,3 +14,17 @@ Once on the calendar page, there are three different types of views; day view, w
 ## Month View
 ![Month View](https://imgur.com/5IGN7Ul.png)
 
+# Adding Tasks
+
+![Task adder](https://imgur.com/X3Bft4b.png)
+Pressing on the plus/add button on the left side when on the calendar page will bring up a modal. Here, users are able to add tasks they want to do during the day. The interesting thing about this task adder though is the users don't choose when a task is added, the program decides a suitable time to add the task for the user. 
+
+# Viewing Tasks 
+
+![Task view](https://imgur.com/lvuJvYt.png)
+Clicking on the calendar button below the task adder on the left side of the page will bring up all of the tasks the user as scheduled on that day in a neat list view. 
+
+#Settings Page
+![Settings](https://imgur.com/7hqXJri.png)
+Clicking on the Settings button on the top right of the page will bring the user to the settings page. Here the user has the ability to change their name, email, the theme of the app,  working hours (decides the earliest and latest a task can be scheduled by the scheduler) and profile picture. 
+
