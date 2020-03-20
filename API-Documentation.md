@@ -322,25 +322,19 @@ If the user enters an invalid task ID
 
 # Get Google Authentication
 
-Get authentication token for user
+Takes user to google sign in page. Upon sign in redirects user to main
+calendar page.
 
 **URL** : `/api/auth/google`
 
-**URL parameters** : `email = the email of the user`
-
 **Method** : `GET`
 
-**Auth required** : `YES`
-
-## Success response
-
-**Code** : `200 OK`
+**Auth required** : `NO`
 
 **Content examples**
 
-Returns all the tasks the current user has
-```json
-{
-	"response" : "OK"
-}
-```
+Redirects user to the /calendar page with the following URL parameters
+
+**email** : base 64 encoded email of signed in user
+
+**accessToken** : bearer token to be passed in header of subsequent requests to authorise user
