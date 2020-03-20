@@ -22,6 +22,7 @@
   * [Usage Examples](https://github.com/se701g2/Doto/wiki/Usage-Example)
 * Back End
   * [API Documentation](https://github.com/se701g2/Doto/wiki/API-Documentation)
+  * [Architecture Diagram](https://github.com/se701g2/Doto/wiki/Architecture-Diagram)
   * [Database Schema](https://github.com/se701g2/Doto/wiki/Database-Schema)
   * [Swagger Markdown](https://github.com/se701g2/Doto/wiki/Swagger-Markdown)
   * [Testing](https://github.com/se701g2/Doto/wiki/Testing-(Backend))
