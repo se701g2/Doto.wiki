@@ -1,0 +1,1 @@
+![Architecture Diagram](https://imgur.com/a/k8gqZUq)
