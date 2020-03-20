@@ -12,6 +12,8 @@
   * [Pull request guidelines](https://github.com/se701g2/Doto/wiki/Pull-request-guidelines)
   * [Commenting guidelines](https://github.com/se701g2/Doto/wiki/Commenting-guidelines)
 ---
+* Overview
+  * [Features and Tech]()
 * Tech
   * [Tech-Stack](https://github.com/se701g2/Doto/wiki/Tech-Stack)
   * [License](https://github.com/se701g2/Doto/wiki/License)
