@@ -13,7 +13,8 @@
 * Link email field to add an additional calendar.
 
 # Back-End Features
-* Refresh jwt tokens for users
+* Use tokens generated via google oauth instead of creating our own (we made our own for the lols)
+* Endpoints for frontend tasks (deleting tasks, etc.)
 
 ## Additional Features* 
 * Gamification, where an avatar's health represents how many tasks were completed (kind of like Habatica)
