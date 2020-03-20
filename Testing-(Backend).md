@@ -20,3 +20,8 @@ This collection can be imported into Postman by using the link above.
 | Key             | Value                      | Description  |
 | --------------- |----------------------------| -------------|
 | `Authorization` | `Bearer YOUR_ACCESS_TOKEN` |              |
+
+## Testing of Database schema
+We use [Mocha](https://mochajs.org/) to test our database schema for User and Task. It runs well with Node, and supports asynchronous testing.
+
+All our tests are added in the 'test' directory within the backend directory. they have 'test' in the filename so that mocha knows to run these tests.
