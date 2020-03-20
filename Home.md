@@ -1,4 +1,4 @@
-Welcome to the Doto wiki! 
+Welcome to the Doto wiki
 
 Doto is an open-source software (OSS) project for produced by Group 2 as an assignment for the course Advanced Software Engineering Development and Methodologies at **The University of Auckland**. 
 
