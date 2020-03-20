@@ -27,6 +27,7 @@
 
 ## Frontend
 - Login Page
+  - Uses Google account
 - Settings Page
 - Calendar Page
   - Day/Week/Month/List Views
