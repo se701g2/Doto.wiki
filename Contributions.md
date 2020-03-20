@@ -9,7 +9,7 @@
 |**Rishab Goswami**|Frontend UI design, Documentation|
 |**Lakshya Oberoi**|Front-end UI designs, Settings page development|
 |**In Ha Ryu**|Front-end Routing, Frontend Unit Test|
-|**Mario Sinovcic**|Front-end development, API integration|
+|**Mario Sinovcic**|Front-end development, API integration, Documentation|
 |**Dinith Wannigama**|Frontend task scheduling algorithm and integrated with/fixed create-task modal functionality, Documentation, Pull request Reviews|
 
 # Back End
