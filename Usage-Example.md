@@ -1,7 +1,11 @@
+## Usage Example
+
+This document takes you through the user experience, and how to use the app.
+
 # Front Page
 ![](https://imgur.com/IK47Q1d.png)
 
-We have decided that in order to log into our app,  users must use google. There aren't any other login methods. This was just a simpler method of logging in. Everyone has a google account and making our own database ensuring that all the data was protected would have been more effort.
+We've come to a conclusion that google must be used to log in to our Calendar app. No other login methods allowed. It is simple as a lot of our target market have google accounts, and google also supports numerous work emails. This ensures us not worrying about securely storing user info as Google already takes care of that.
 
 # Calendar Page
 Once on the calendar page, the user can view and manipulate all of their tasks. There are three different types of views; day view, week view and month view. The intent of this is to display the user's tasks in whatever way is easiest for them to quickly understand. 
@@ -24,6 +28,9 @@ Pressing on the plus/add button on the left side when on the calendar page will 
 
 ![Task view](https://imgur.com/lvuJvYt.png)
 Clicking on the calendar button below the task adder on the left side of the page will bring up all of the tasks the user as scheduled on that day in a neat list view. 
+
+![Task expand](https://i.imgur.com/xs3CMNs.png)
+By clicking on the task in the calendar you can expand and see more details about it.
 
 # Settings Page
 ![Settings](https://imgur.com/7hqXJri.png)
