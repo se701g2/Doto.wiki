@@ -34,6 +34,7 @@ By clicking on the task in the calendar you can expand and see more details abou
 
 # Settings Page
 ![Settings-Purple](https://i.imgur.com/zam05IU.png)
+
 ![Settings-Green] (https://i.imgur.com/fs1uBis.png)
 Clicking on the Settings button on the top right of the page will bring the user to the settings page. Here the user can view their account info, input working ours and change calendar themes (these also persist on the Calendar page). 
 
