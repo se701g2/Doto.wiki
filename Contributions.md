@@ -23,7 +23,7 @@
 |**Yin Wang**|(pls add ur contributions)|
 |**Jason Yao**|Code reviews, API design, API implementation, Documentation|
 |**Tao Natalie Zhu**|Pull request reviews, testing of API|
-|**Yiran Zou**|(pls add ur contributions)|
+|**Yiran Zou**|Database schema, Google authentication|
 
 # Dev-ops
 | Team Member | Contribution|
