@@ -4,7 +4,8 @@
 We have decided that in order to log into our app,  users must use google. There aren't any other login methods. This was just a simpler method of logging in. Everyone has a google account and making our own database ensuring that all the data was protected would have been more effort.
 
 # Calendar Page
-Once on the calendar page, there are three different types of views; day view, week view and month view
+Once on the calendar page, the user can view and manipulate all of their tasks. There are three different types of views; day view, week view and month view. The intent of this is to display the user's tasks in whatever way is easiest for them to quickly understand. 
+
 ## Day View
 ![Day View](https://imgur.com/PVWYwBB.png)
 
