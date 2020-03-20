@@ -50,8 +50,15 @@
 - Put the entry point of the program at the bottom (e.g. `main()`)
 - Put the first method called by `main()` at the top below the constants
 - Put called methods below the caller
+- Use semicolons (although Prettier should automatically add these when you auto-format)
 
 ---
 
 # Comments
 - Don't commit commented out code to master, unless it's for a very good reason
+
+---
+
+# React
+- Use functions, **not classes**, to make React components
+- Use `useState()` to handle state
