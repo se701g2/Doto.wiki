@@ -5,7 +5,7 @@ Developers only need to make sure they have a `.env` file containing the connect
 
 ## Development database
 
-We have two databases set up for this project. The first database is hosted on MongoDB Atlas, this is our development database where each contributor can connect to during development. By default, to connect to this database the environment variable in your `.env` file should contain the connection string to connect to this database. The environment variable is called `DEVELOPMENT_DB_CONN`.  
+We have two databases set up for this project. The first database is hosted on MongoDB Atlas, this is our development database where each contributor can connect to during development. By default, to connect to this database the environment variable in your `.env` file should contain the connection string to connect to this database. The environment variable is called `DEVELOPMENT_DB_CONN`. Alternatively, if you wish to connect to a local database on your machine, then make sure mongodb is up and running and you can connect with mongoose (in `index.js` using the appropriate port number on your local mongodb instance).
 
 ## Production database
 
