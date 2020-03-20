@@ -331,8 +331,6 @@ calendar page.
 
 **Auth required** : `NO`
 
-**Content examples**
-
 Redirects user to the /calendar page with the following URL parameters
 
 **email** : base 64 encoded email of signed in user
