@@ -7,7 +7,7 @@
 |**Nisarag Bhatt**| Setting up react frontend configured with Eslint, Prettier and Material UI. Made Login Page and Global Theme changer with unit tests. Integrated backend with the calendar page so tasks persist. |
 |**Jamie-Lee Bird**|Frontend Calendar Component UI design|
 |**Rishab Goswami**|Frontend UI design, Documentation|
-|**Lakshya Oberoi**|Front-end UI designs, Settings page development|
+|**Lakshya Oberoi**|Front-end UI designs, Settings page development, Front-end PR reviews|
 |**In Ha Ryu**|Front-end Routing, Frontend Unit Test|
 |**Mario Sinovcic**|Front-end development, API integration, Documentation|
 |**Dinith Wannigama**|Frontend task scheduling algorithm and integrated with/fixed create-task modal functionality, Documentation, Pull request Reviews|
