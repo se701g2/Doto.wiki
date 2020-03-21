@@ -20,7 +20,7 @@
 |**Shane Du Plessis**|Backend API routing|
 |**Feneel Sanghavi**|Backend Swagger, Documentation|
 |**Jonathan Venema**|Backend API development and testing, swagger|
-|**Yin Wang**|Code review, morale boosting|
+|**Yin Wang**|Code review, morale boost|
 |**Jason Yao**|Code reviews, API design, API implementation, Documentation|
 |**Tao Natalie Zhu**|Pull request reviews, testing of API, Documentation|
 |**Yiran Zou**|Database schema, Google authentication|
