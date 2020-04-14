@@ -1,7 +1,7 @@
 ## Testing of Schema
 Unit tests for our Schemas were written using the Mocha framework. 
 
-The tests can be run with `npm test` in the terminal.
+The tests can be run with `yarn test` in the terminal. In order to successfully run the tests, `MongoDB` needs to be installed and running separately as a live process.
 
 ## Testing of API
 Postman Collections and Test scripts were used to test our APIs.
