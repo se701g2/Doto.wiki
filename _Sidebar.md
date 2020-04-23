@@ -4,6 +4,7 @@
 * Team
   * [Contributors](https://github.com/se701g2/Doto/wiki/Contributors)
   * [Contributions](https://github.com/se701g2/Doto/wiki/Contributions)
+  * [All-Contributions Bot](https://github.com/se701g2/Doto/wiki/All-Contributors-Bot)
 * Best practices
   * [Coding Conventions](https://github.com/se701g2/Doto/wiki/Coding-Conventions)
   * [Git conventions and practices](https://github.com/se701g2/Doto/wiki/Git-Practices-and-Conventions)
