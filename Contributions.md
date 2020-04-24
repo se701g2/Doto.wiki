@@ -1,3 +1,39 @@
+# Team 1
+
+| Team Member | Contribution|
+|-------------|-------------|
+
+# Team 2
+
+| Team Member | Contribution|
+|-------------|-------------|
+|**Alex Monk**| Developed the feature requiring login to access the calendar, settings etc. Added All-Contributors bot to the repository. Updated wiki. Team leader, organised meetings.|
+
+# Team 3
+
+| Team Member | Contribution|
+|-------------|-------------|
+
+# Team 14
+
+| Team Member | Contribution|
+|-------------|-------------|
+
+# Team 5
+
+| Team Member | Contribution|
+|-------------|-------------|
+
+# Team 6
+
+| Team Member | Contribution|
+|-------------|-------------|
+
+# Team 7
+
+| Team Member | Contribution|
+|-------------|-------------|
+
 # Front End 
 
 | Team Member | Contribution|
