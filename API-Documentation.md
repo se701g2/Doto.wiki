@@ -6,7 +6,7 @@ Get a users information based off email
 
 **Method** : GET
 
-** Auth required** : NO
+**Auth required** : NO
 
 **Data constraints**
 
@@ -51,7 +51,7 @@ Update a users information
 
 **Method** : PUT
 
-** Auth required** : `YES`
+**Auth required** : `YES`
 
 **Data constraints**
 
