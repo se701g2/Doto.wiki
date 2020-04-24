@@ -2,37 +2,57 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Harrison Leach** ||
+| Tony Liu ||
+| Matt Eden ||
 
 # Team 2
 
 | Team Member | Contribution|
 |-------------|-------------|
 |**Alex Monk**| Developed the feature requiring login to access the calendar, settings etc. Added All-Contributors bot to the repository. Updated wiki. Team leader, organised meetings.|
+| Andy Huang ||
+| Shunji Takano ||
 
 # Team 3
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Rupert Moran-Adcock** | |
+| Johathan Sayalak||
+| Niko Tjandra ||
 
-# Team 14
+# Team 4
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Salma Sanad** ||
+| Harman Lamba ||
+| Eric Pedrido ||
 
 # Team 5
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Ting-Kai Chen** ||
+| Chinmay Deshmukh||
+| Brian Zhang ||
 
 # Team 6
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Kimberley Evans-Parker** ||
+| Utsav Trivedi ||
+| Bradley Coleman ||
 
 # Team 7
 
 | Team Member | Contribution|
 |-------------|-------------|
+| **Jordan Sim-Smith** ||
+| Preet Patel ||
+| Xiaoji Sun ||
 
 # Front End 
 
