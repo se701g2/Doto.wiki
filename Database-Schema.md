@@ -17,13 +17,21 @@ For a user, we have these properties:
     },
     themePreference: {
         type: String
+    },
+    startTime: {
+        type: Date,
+    },
+    endTime: {
+        type: Date
     }
 }
 ```
 - email is the unique ID for each user
 - name is the full name of the user
 - picture is an image url of the user's profile picture
-- themePreference is what theme they choose to have for the app
+- themePreference is the theme choosen by the user for the app
+- startTime is the time chosen by the user as the start time for their daily working hours
+- endTime is the time chosen by the user as the end time for their daily working hours
 
 ### Task Schema
 
@@ -64,6 +72,9 @@ For a user, we have these properties:
     },
     reminderDate: {
         type: Date
+    },
+    isComplete: {
+        type: Boolean
     }
 ```
 - user references the user schema unique id 
@@ -76,3 +87,4 @@ For a user, we have these properties:
 - startDate is the date when the task is scheduled to start
 - endDate is the date when the task is scheduled to end
 - reminderDate is the date when the user wants to schedule a reminder
+- isComplete states whether the task has been completed or not
