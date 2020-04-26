@@ -4,7 +4,7 @@
 |-------------|-------------|
 | **Harrison Leach** ||
 | Tony Liu ||
-| Matt Eden | Improved the responsiveness of the Doto UI to support a range of devices. Upgrade the package manager used by Doto to [yarn](https://yarnpkg.com/). Managed a Discord server to facilitate team communication throughout the project. Co-authored the demo script. |
+| Matt Eden | Improved the responsiveness of the Doto UI to support a range of devices. Upgraded the package manager used by Doto to [yarn](https://yarnpkg.com/). Managed a Discord server to facilitate team communication throughout the project. Co-authored the demo script. |
 
 # Team 2
 
