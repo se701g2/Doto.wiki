@@ -154,6 +154,8 @@ Get all users details
 | name | string |  | No |
 | picture | string |  | No |
 | themePreference | string |  | No |
+| startTime | date | | No |
+| endTime | date | | No |
 
 #### Users
 
@@ -175,6 +177,10 @@ Get all users details
 | startDate | date |  | Yes |
 | endDate | date |  | Yes |
 | reminderDate | date |  | No |
+| isComplete | boolean |  | No |
+| dueDate | date |  | No |
+| travelTime | integer |  | No |
+| reminderType | integer |  | No |
 
 #### Tasks
 
