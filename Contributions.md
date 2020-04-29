@@ -51,7 +51,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 | **Jordan Sim-Smith** ||
-| Preet Patel ||
+| Preet Patel |Worked on Front End UI. Adding features such as editing tasks, Database schema redesign, bug fixes across Doto, voicing, shooting and editing the Doto demo video|
 | Xiaoji Sun ||
 
 # Front End 
