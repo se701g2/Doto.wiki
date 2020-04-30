@@ -44,7 +44,7 @@
 |-------------|-------------|
 | **Kimberley Evans-Parker** |Added UI for duration when adding tasks.  Worked on gamification;  Added UI and functionality for streak and points.  Added functionality to the market place (allowed unlocking of themes)|
 | Utsav Trivedi ||
-| Bradley Coleman ||
+| **Bradley Coleman** || Worked on gamification. Implemented the stats modal. 
 
 # Team 7
 
