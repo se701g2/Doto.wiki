@@ -76,6 +76,26 @@ For a user, we have these properties:
     isComplete: {
         type: Boolean
     }
+    dueDate: {
+        type: Date,
+        required: true,
+    },
+    travelTime: {
+        type: Number,
+        required: true,
+    },
+    reminderType: {
+        type: Number,
+        required: false,
+    },
+    earliestDate: {
+        type: Date,
+        required: true,
+    },
+    category: {
+        type: Number,
+    },
+
 ```
 - user references the user schema unique id 
 - taskId is the unique id for the task 
@@ -88,3 +108,8 @@ For a user, we have these properties:
 - endDate is the date when the task is scheduled to end
 - reminderDate is the date when the user wants to schedule a reminder
 - isComplete states whether the task has been completed or not
+- dueDate is the date the task is due
+- travelTime is the time taken to travel between task locations
+- reminderType is the type of reminder
+- earliestDate is the earliest date a task can be scheduled
+- category is the nature of the task 
