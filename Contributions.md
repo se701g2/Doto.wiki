@@ -34,7 +34,7 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
-| **Ting-Kai Chen** ||
+| **Ting-Kai Chen** |Linked the start and end time from the settings page to tasks and the user so, the scheduling algorithm takes into account the active hours |
 | Chinmay Deshmukh||
 | Brian Zhang |Developed working hour feature and new UI feature in setting page. |
 
