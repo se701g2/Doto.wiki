@@ -42,7 +42,7 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
-| **Kimberley Evans-Parker** ||
+| **Kimberley Evans-Parker** |Added UI for duration when adding tasks.  Added streak with functionality.  Added points with functionality.  Added functionality to the market place (allowed unlocking of themes)|
 | Utsav Trivedi ||
 | Bradley Coleman ||
 
