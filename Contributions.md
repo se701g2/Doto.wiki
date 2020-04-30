@@ -36,7 +36,7 @@
 |-------------|-------------|
 | **Ting-Kai Chen** ||
 | Chinmay Deshmukh||
-| Brian Zhang ||
+| Brian Zhang |Developed working hour feature and new UI feature in setting page. |
 
 # Team 6
 
