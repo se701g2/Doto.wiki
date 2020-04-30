@@ -50,7 +50,7 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
-| **Jordan Sim-Smith** ||
+| **Jordan Sim-Smith** |Configured backend logging using Winston. Configured multi-package support and formatting using lerna. Updated task list to show start dates.|
 | Preet Patel |Worked on Front End UI. Adding features such as editing tasks, Database schema redesign, bug fixes across Doto, voicing, shooting and editing the Doto demo video|
 | Xiaoji Sun ||
 
