@@ -27,7 +27,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 | **Salma Sanad** ||
-| Harman Lamba |Developed deleting tasks feature. Added new API calls for edit and delete backend. Added tests for the feature. Fixed some Async bugs that were present in the backend API calls|
+| Harman Lamba |Developed deleting tasks feature. Added new API calls for edit and delete backend. Added tests for the delete task feature. Fixed some Async bugs that were present in the backend API calls|
 | Eric Pedrido ||
 
 # Team 5
