@@ -20,7 +20,7 @@
 |-------------|-------------|
 | **Rupert Moran-Adcock** | |
 | Johathan Sayalak||
-| Niko Tjandra ||
+| Niko Tjandra |Developed the date validation feature and added the earliest date field to tasks|
 
 # Team 4
 
