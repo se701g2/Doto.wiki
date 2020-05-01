@@ -156,6 +156,8 @@ Get all users details
 | themePreference | string |  | No |
 | startTime | date | | No |
 | endTime | date | | No |
+| points | integer | | No |
+| unlockedItems | array | | No |
 
 #### Users
 
@@ -181,6 +183,8 @@ Get all users details
 | dueDate | date |  | No |
 | travelTime | integer |  | No |
 | reminderType | integer |  | No |
+| earliestDate | date | | Yes |
+| category | integer | | No |
 
 #### Tasks
 
