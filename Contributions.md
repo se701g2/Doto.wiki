@@ -18,7 +18,7 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
-| **Rupert Moran-Adcock** | |
+| **Rupert Moran-Adcock** |Developed the task categories feature. Team leader. Wrote Demo Script |
 | Johathan Sayalak||
 | Niko Tjandra |Developed the date validation feature and added the earliest date field to tasks|
 
