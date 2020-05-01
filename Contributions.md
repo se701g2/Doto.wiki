@@ -2,7 +2,7 @@
 
 | Team Member | Contribution|
 |-------------|-------------|
-| **Harrison Leach** ||
+| **Harrison Leach** | Added the ability to complete tasks. Integrated edit task endpoint with the frontend. Added persistence of user's points and unlocked items.|
 | Tony Liu |Implemented reminders for calendar tasks and a notification system. Added drag and drop functionality to calendar tasks. Fixed some UI/build bugs. Updated mongo tests and Readme.|
 | Matt Eden | Improved the responsiveness of the Doto UI to support a range of devices. Upgraded the package manager used by Doto to [yarn](https://yarnpkg.com/). Managed a Discord server to facilitate team communication throughout the project. Co-authored the demo script. Updated the wiki to incorporate contributors from Group 5.|
 
