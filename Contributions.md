@@ -19,7 +19,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 | **Rupert Moran-Adcock** |Developed the task categories feature. Team leader. Wrote Demo Script |
-| Johathan Sayalak||
+| Johathan Sayalak| Added displaying of the due date to appointments. Bug fixes |
 | Niko Tjandra |Developed the date validation feature and added the earliest date field to tasks|
 
 # Team 4
