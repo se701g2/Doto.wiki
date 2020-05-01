@@ -7,23 +7,31 @@ For a user, we have these properties:
     email: {
     type: String,
     required: true,
-    unique: true
+    unique: true,
     },
     name: {
         type: String, 
     }, 
     picture: {
-        type: String
+        type: String,
     },
     themePreference: {
-        type: String
+        type: String,
     },
     startTime: {
         type: Date,
     },
     endTime: {
-        type: Date
-    }
+        type: Date,
+    },
+    points: {
+        type: Number,
+    },
+    unlockedItems: [
+        {
+            type: String,
+        },
+    ],
 }
 ```
 - email is the unique ID for each user
@@ -32,18 +40,20 @@ For a user, we have these properties:
 - themePreference is the theme choosen by the user for the app
 - startTime is the time chosen by the user as the start time for their daily working hours
 - endTime is the time chosen by the user as the end time for their daily working hours
+- points is the amount of points the user has accumulated from the gamification features
+- unlockedItems are a list of items the user has unlocked from the gamification features
 
 ### Task Schema
 
 ```
     user: {
         type: String,
-        required: true
+        required: true,
     },
     taskId: {
         type: String,
         required: true,
-        unique: true
+        unique: true,
     },
     title: {
         type: String,
@@ -56,25 +66,25 @@ For a user, we have these properties:
         type: String,
     },
     priority: {
-        type: Number
+        type: Number,
     },
     duration: {
         type: Number,
-        required: true
+        required: true,
     },
     startDate: {
         type: Date,
-        required: true
+        required: true,
     },
     endDate: {
         type: Date,
-        required: true
+        required: true,
     },
     reminderDate: {
-        type: Date
+        type: Date,
     },
     isComplete: {
-        type: Boolean
+        type: Boolean,
     }
     dueDate: {
         type: Date,
