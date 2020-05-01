@@ -12,7 +12,7 @@
 |-------------|-------------|
 |**Alex Monk**| Developed the feature requiring login to access the calendar, settings etc. Added All-Contributors bot to the repository. Updated wiki. Team leader, organised meetings.|
 | Andy Huang ||
-| Shunji Takano ||
+| Shunji Takano |Developed the feature requiring login to access the calendar, settings etc.|
 
 # Team 3
 
