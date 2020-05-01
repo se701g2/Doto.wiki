@@ -43,7 +43,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 | **Kimberley Evans-Parker** |Added UI for duration when adding tasks.  Worked on gamification;  Added UI and functionality for streak and points.  Added functionality to the market place (allowed unlocking of themes)|
-| Utsav Trivedi || Added travel time concept for scheduling a task. Added productivity mode and UI for Marketplace.
+| Utsav Trivedi | Added travel time concept for scheduling a task. Added productivity mode and UI for Marketplace.
 | Bradley Coleman |Worked on the gamification feature. Implemented the stats modal|
 
 # Team 7
