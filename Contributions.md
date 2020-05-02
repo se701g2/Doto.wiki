@@ -11,7 +11,7 @@
 | Team Member | Contribution|
 |-------------|-------------|
 |**Alex Monk**| Developed the feature requiring login to access the calendar, settings etc. Added All-Contributors bot to the repository. Updated wiki. Team leader, organised meetings.|
-| Andy Huang || Refactored code for the back-end, started work on theme design and colour selection
+| Andy Huang | Refactored code for the back-end, started work on theme design and colour selection
 | Shunji Takano |Developed the feature requiring login to access the calendar, settings etc.|
 
 # Team 3
